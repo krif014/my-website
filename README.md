@@ -49,9 +49,28 @@ Fully responsive design
 
 ## 📸 Preview
 
-<p align="center">
-  <img src="./preview1.png" height="400"/>
-  <img src="./preview2.png" height="400"/>
+<p>
+  <a href="./Hero.png">
+  <img src="./Hero.png" width="45%"/>
+  </a>  
+  <a href="./HeroFooter.png">
+  <img src="./HeroFooter.png" width="45%"/>
+  </a>  
+  <a href="./About.png">
+  <img src="./About.png" width="45%"/>
+  </a>  
+  <a href="./AboutUs.png">
+  <img src="./AboutUs.png" width="45%"/>
+  </a>  
+  <a href="./Reviews.png">
+  <img src="./Reviews.png" width="45%"/>
+  </a>  
+  <a href="./Projects.png">
+  <img src="./Projects.png" width="45%"/>
+  </a>  
+  <a href="./Contact.png">
+  <img src="./Contact.png" width="45%"/>
+  </a>  
 </p>
 
 
