@@ -54,7 +54,7 @@ Fully responsive design
 <a href="./Hero.png">
   <img src="./Hero.png" width="45%" />
 </a>
-
+<br/>
 <a href="./HeroFooter.png">
   <img src="./HeroFooter.png" width="45%" />
 </a>
@@ -64,7 +64,7 @@ Fully responsive design
 <a href="./About.png">
   <img src="./About.png" width="45%" />
 </a>
-
+<br/>
 <a href="./AboutUs.png">
   <img src="./AboutUs.png" width="45%" />
 </a>
@@ -74,7 +74,7 @@ Fully responsive design
 <a href="./Reviews.png">
   <img src="./Reviews.png" width="45%" />
 </a>
-
+<br/>
 <a href="./Projects.png">
   <img src="./Projects.png" width="45%" />
 </a>
