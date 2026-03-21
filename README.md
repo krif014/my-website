@@ -1,4 +1,4 @@
-![Banner](./)
+![Banner](./badge.png)
 
 # 🤖 Krif AI & Robotics
 
