@@ -1,4 +1,4 @@
-![Banner](./badge.png)
+<img src="./badge.png" width="100%">
 
 # 🤖 Krif AI & Robotics
 
