@@ -52,37 +52,37 @@ Fully responsive design
 <p align="center">
 
 <a href="./Hero.png">
-  <img src="./Hero.png" width="45%" />
+  <img src="./Hero.png" width="70%" />
 </a>
-<br/>
+<br/><br/>
 <a href="./HeroFooter.png">
-  <img src="./HeroFooter.png" width="45%" />
+  <img src="./HeroFooter.png" width="70%" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="./About.png">
-  <img src="./About.png" width="45%" />
+  <img src="./About.png" width="70%" />
 </a>
-<br/>
+<br/><br/>
 <a href="./AboutUs.png">
-  <img src="./AboutUs.png" width="45%" />
+  <img src="./AboutUs.png" width="70%" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="./Reviews.png">
-  <img src="./Reviews.png" width="45%" />
+  <img src="./Reviews.png" width="70%" />
 </a>
-<br/>
+<br/><br/>
 <a href="./Projects.png">
-  <img src="./Projects.png" width="45%" />
+  <img src="./Projects.png" width="70%" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="./Contact.png">
-  <img src="./Contact.png" width="45%" />
+  <img src="./Contact.png" width="70%" />
 </a>
 
 </p>
