@@ -49,7 +49,7 @@ Fully responsive design
 
 ## 📸 Preview
 
-<p>
+<div display="flex" flex-direction="column" gap="25px">
   <a href="./Hero.png">
   <img src="./Hero.png" width="45%"/>
   </a>  
@@ -71,7 +71,7 @@ Fully responsive design
   <a href="./Contact.png">
   <img src="./Contact.png" width="45%"/>
   </a>  
-</p>
+</div>
 
 
 🛠️ Technologies Used
