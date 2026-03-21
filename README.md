@@ -73,6 +73,10 @@
   <a href="./Projects.png">
     <img src="./Projects.png" width="70%" />
   </a>
+  </br> 
+  <a href="./Partners.png">
+    <img src="./Partners.png" width="70%" />
+  </a> 
   <br/>
   <a href="./Contact.png">
     <img src="./Contact.png" width="70%" />
