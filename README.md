@@ -49,7 +49,7 @@ Fully responsive design
 
 ## 📸 Preview
 
-<div display="flex" flex-direction="column" gap="25px">
+<div style =" display:flex,flex-direction:column,gap:25px ">
   <a href="./Hero.png">
   <img src="./Hero.png" width="45%" margin-buttom="10px"/>
   </a>  
