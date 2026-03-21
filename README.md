@@ -51,25 +51,25 @@ Fully responsive design
 
 <div display="flex" flex-direction="column" gap="25px">
   <a href="./Hero.png">
-  <img src="./Hero.png" width="45%"/>
+  <img src="./Hero.png" width="45%" margin-buttom="10px"/>
   </a>  
   <a href="./HeroFooter.png">
-  <img src="./HeroFooter.png" width="45%"/>
+  <img src="./HeroFooter.png" width="45%" margin-buttom="10px"/>
   </a>  
   <a href="./About.png">
-  <img src="./About.png" width="45%"/>
+  <img src="./About.png" width="45%" margin-buttom="10px"/>
   </a>  
   <a href="./AboutUs.png">
-  <img src="./AboutUs.png" width="45%"/>
+  <img src="./AboutUs.png" width="45%" margin-buttom="10px"/>
   </a>  
   <a href="./Reviews.png">
-  <img src="./Reviews.png" width="45%"/>
+  <img src="./Reviews.png" width="45%" margin-buttom="10px"/>
   </a>  
   <a href="./Projects.png">
-  <img src="./Projects.png" width="45%"/>
+  <img src="./Projects.png" width="45%" margin-buttom="10px" />
   </a>  
   <a href="./Contact.png">
-  <img src="./Contact.png" width="45%"/>
+  <img src="./Contact.png" width="45%" margin-buttom="10px"/>
   </a>  
 </div>
 
